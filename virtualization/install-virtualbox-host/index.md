@@ -21,7 +21,7 @@ There are two ways to install `virtualbox`:
 
 ### Preparation
 
-Before trying to install VirtualBox, please make sure your version of Kali Linux is [up-to-date](/docs/general-use/updating-kali/), our [apt sources are properly set](/docs/general-use/kali-apt-sources/#default-network-repository-value) and if required, reboot the machine:
+Before trying to install VirtualBox, please make sure your version of Kali Linux is [up-to-date](/docs/general-use/updating-kali/), our [apt sources are properly set](/docs/general-use/kali-apt-sources/#default-apt-network-repositories-configuration) and if required, reboot the machine:
 
 ```console
 kali@kali:~$ sudo apt update
