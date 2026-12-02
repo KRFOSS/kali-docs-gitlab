@@ -47,9 +47,7 @@ kali@kali:~$
 
 ## SSH client: Support for GSS-API
 
-<!-- Add link to release: [Kali Linux 2026.3](/blog/kali-linux-2026-3-release/ -->
-
-Starting with Kali Linux 2026.3, the SSH client doesn't include support for the GSS-API key exchange anymore.
+Starting with [Kali Linux 2026.3](/blog/kali-linux-2026-3-release/), the SSH client doesn't include support for the GSS-API key exchange anymore.
 
 For those who need this functionality, it's possible to get it back by installing the alternative package `openssh-client-gssapi`. In practical terms, this package should be the same as the stock openssh package, but with the GSS-API patch applied. More information can be found in the announcement at <https://lists.debian.org/debian-devel/2024/04/msg00044.html>.
 
