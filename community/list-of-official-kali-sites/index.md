@@ -224,7 +224,7 @@ We're on social platforms too, if you want to to follow us for any announcements
 - [Mastodon](https://infosec.exchange/@kalilinux)
 - [Substack](https://kalilinux.substack.com/)
 - [`X`](https://X.com/kalilinux) _(formerly known as Twitter)_
-<!--- [LinkedIn](https://linkedin.com/groups/4845751/)-->
+<!-- [LinkedIn](https://linkedin.com/groups/4845751/)-->
 
 <!--
 #1

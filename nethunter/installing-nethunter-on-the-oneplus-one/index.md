@@ -459,40 +459,40 @@ Once Kali NetHunter is on the device, we can use the new app store to make sure 
 ## Links/Downloads
 
 - [cm-11.0-XNPH44S-bacon-signed-fastboot.zip](https://web.archive.org/web/20150302130830if_/http://builds.cyngn.com/factory/bacon/cm-11.0-XNPH44S-bacon-signed-fastboot.zip)
-  <!--- MD5: `cc9280f80963077014365c037bb9a5bf`-->
-  <!--- SHA1: `71a97f6ce39ddedeaef410a31c29f3369a1393f4`-->
+  <!-- MD5: `cc9280f80963077014365c037bb9a5bf`-->
+  <!-- SHA1: `71a97f6ce39ddedeaef410a31c29f3369a1393f4`-->
   - SHA256: `249bf098bb2b9ea187691c5b9f6b11084071ab7a0997f38921370bfbb03ad80f`
-  <!--- SHA512: `cdfe9ec6e306af746d8d4df66ad3c600c911da4c467c304c3de613798754e4efd94fa0c9ef79ba804c6c779847b0b07058b7f28fa7aea9b1fa8f5155b7ff39e7`-->
+  <!-- SHA512: `cdfe9ec6e306af746d8d4df66ad3c600c911da4c467c304c3de613798754e4efd94fa0c9ef79ba804c6c779847b0b07058b7f28fa7aea9b1fa8f5155b7ff39e7`-->
 - [cm-13.1.2-ZNH2KAS3P0-bacon-signed-8502142fdc.zip](https://web.archive.org/web/20161228005517/http://builds.cyngn.com/factory/bacon/cm-13.1.2-ZNH2KAS3P0-bacon-signed-8502142fdc.zip)
-  <!--- MD5: `a40ddd581f58fb1588ed19571d32fedf`-->
-  <!--- SHA1: `8502142fdc1bcffb297ec14e794dea59cf5059f7`-->
+  <!-- MD5: `a40ddd581f58fb1588ed19571d32fedf`-->
+  <!-- SHA1: `8502142fdc1bcffb297ec14e794dea59cf5059f7`-->
   - SHA256: `53f0e58953e630e167aef100dc120d7c85a2ca779b67dfdb26f02b53547e2638`
-  <!--- SHA512: `01582e078ff2ecaf61343705242644bcdb335d8d56c78871e54f0a132b6451ab78c0ca31f7b04fc114cba52353bfa358e08a99c7d26f4730ed84fd833dcec421`-->
+  <!-- SHA512: `01582e078ff2ecaf61343705242644bcdb335d8d56c78871e54f0a132b6451ab78c0ca31f7b04fc114cba52353bfa358e08a99c7d26f4730ed84fd833dcec421`-->
 - [lineage-17.1-20210325-nightly-bacon-signed.zip](https://archive.org/download/lineageos-17.1-20210325-bacon/lineage-17.1-20210325-nightly-bacon-signed.zip)
-  <!--- MD5: `f92384cbf955efa577f3c92cd5fd5d07`-->
-  <!--- SHA1: `6ca4ebdbc5b731327da448bdee2b1b377b9cc40c`-->
+  <!-- MD5: `f92384cbf955efa577f3c92cd5fd5d07`-->
+  <!-- SHA1: `6ca4ebdbc5b731327da448bdee2b1b377b9cc40c`-->
   - SHA256: `50d9b2a4a60b110c6f9c7b602e13ae23a85d6036352fbc877f72fec512f4682b`
-  <!--- SHA512: `a80ec61cd5e8237d77ae192019a4b7763f56c4264540008f4a4e73f6f81755863403987a80263cab511d1589f717af3922b51c8796dd9e1afa9fd0ac817b1001`-->
+  <!-- SHA512: `a80ec61cd5e8237d77ae192019a4b7763f56c4264540008f4a4e73f6f81755863403987a80263cab511d1589f717af3922b51c8796dd9e1afa9fd0ac817b1001`-->
 - [lineage-18.1-20240306-nightly-bacon-signed.zip](https://lineage-archive.timschumi.net/build/18166)
-  <!--- MD5: `58a42ed2da1672f4ac1ab462f2223a0c`-->
-  <!--- SHA1: `a608217c0f588d009a3a12baf3d76c756506e4c6`-->
+  <!-- MD5: `58a42ed2da1672f4ac1ab462f2223a0c`-->
+  <!-- SHA1: `a608217c0f588d009a3a12baf3d76c756506e4c6`-->
   - SHA256: `d19c26cee2e2b664dc4a84378eb92c9ced986fcba0a8e926d93e247aaa673723`
-  <!--- SHA512: `fee273f6909d7b4ccc3f219a02dd85901a34e306c9a777fde2ca26c9910a85fd7174f076c81e9079a537c4f5a8c1716a59d219d6685d2d1759c38a755a3c5feb`-->
+  <!-- SHA512: `fee273f6909d7b4ccc3f219a02dd85901a34e306c9a777fde2ca26c9910a85fd7174f076c81e9079a537c4f5a8c1716a59d219d6685d2d1759c38a755a3c5feb`-->
 - [Magisk-v27.0.apk](https://github.com/topjohnwu/Magisk/releases/download/v27.0/Magisk-v27.0.apk)
-  <!--- MD5: `4475064c5f6a5474e31f2f3dfafc22ed`-->
-  <!--- SHA1: `872199f3781706f51b84d8a89c1d148d26bcdbad`-->
+  <!-- MD5: `4475064c5f6a5474e31f2f3dfafc22ed`-->
+  <!-- SHA1: `872199f3781706f51b84d8a89c1d148d26bcdbad`-->
   - SHA256: `f511bd33d3242911d05b0939f910a3133ef2ba0e0ff1e098128f9f3cd0c16610`
-  <!--- SHA512: `cf6095f2d93e078f42d26265699deed377af12f304dd83179140d32a69a034639d4e07b83b8bb999d503f6d8dc6ced46b6b88741ed39771eed6a12411648e4bc`-->
+  <!-- SHA512: `cf6095f2d93e078f42d26265699deed377af12f304dd83179140d32a69a034639d4e07b83b8bb999d503f6d8dc6ced46b6b88741ed39771eed6a12411648e4bc`-->
 - [Magisk-v28.0.apk](https://github.com/topjohnwu/Magisk/releases/download/v27.0/Magisk-v27.0.apk)
-  <!--- MD5: `4d1de127abc2e9aa2b8582c8c5614085`-->
-  <!--- SHA1: `84c3cdea6f4b10d0e2abeb24bdfead502a348a63`-->
+  <!-- MD5: `4d1de127abc2e9aa2b8582c8c5614085`-->
+  <!-- SHA1: `84c3cdea6f4b10d0e2abeb24bdfead502a348a63`-->
   - SHA256: `1b1eebac29f8ab1a41e5f20bbdceefb3341e93bc3d55a0f995c902b0fe877fe2`
-  <!--- SHA512: `c335f687121eecc37f9bb8cc1502d3053c5e58f6cd2213fce2dee0e89d1f3b58e7fb80449a33a0ebb4f58f56b72460d37192d81c87a0aa0fa4c55bf6cc4ef571`-->
+  <!-- SHA512: `c335f687121eecc37f9bb8cc1502d3053c5e58f6cd2213fce2dee0e89d1f3b58e7fb80449a33a0ebb4f58f56b72460d37192d81c87a0aa0fa4c55bf6cc4ef571`-->
 - [twrp-3.6.2_9-0-bacon.img](https://dl.twrp.me/bacon/twrp-3.6.2_9-0-bacon.img)
-  <!--- MD5: `c0bf466f66629f8ae8f25c616a84767f`-->
-  <!--- SHA1: `7c77b44ec1b0f47c6618efe0675800ee9e9ec8ec`-->
+  <!-- MD5: `c0bf466f66629f8ae8f25c616a84767f`-->
+  <!-- SHA1: `7c77b44ec1b0f47c6618efe0675800ee9e9ec8ec`-->
   - SHA256: `1b165d6feee41e705e5fc3d208762aba6fac400fb61f12fd0ae54ced0642acc8`
-  <!--- SHA512: `277766e84e56c761682711c9dd9558b7a30de1c0ee19839f5877204f0ac65b7ae56a24aa6b66960016926e02281df03cdc2707cba784be6d2831dacb535507c7`-->
+  <!-- SHA512: `277766e84e56c761682711c9dd9558b7a30de1c0ee19839f5877204f0ac65b7ae56a24aa6b66960016926e02281df03cdc2707cba784be6d2831dacb535507c7`-->
 - [nethunter-\*-oneplus1-eleven-kalifs-full.zip](https://kali.download/nethunter-images/current/)
 
 - - -
