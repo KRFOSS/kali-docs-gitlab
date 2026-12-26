@@ -41,7 +41,8 @@ Do this step **only** if you got your watch with WearOS3.
 
 Magisk **24.3** is recommended.
 **OneOS** is recommended for wireless injection, as any added system files like nexmon firmware or libs will be replaced on Stock WearOS after reboot.
-**UPDATE** Stock WearOS2 is now also supported thanks to the Nexmon Magisk module by [apk0mix5900](https://github.com/apk0mix5900).
+Stock WearOS2 is now also supported thanks to the Nexmon Magisk module by [apk0mix5900](https://github.com/apk0mix5900).
+**UPDATE** As of 2026.4 release, NetHunter apps now support round screen thanks to [19flesh91](https://gitlab.com/19flesh91).
 
 - Boot into bootloader again
 - Disable vbmeta verification: `fastboot --disable-verity --disable-verification flash vbmeta vbmeta.img`
@@ -89,12 +90,8 @@ Magisk **24.3** is recommended.
 
 ## How to update
 
-- If you notice there is new app version, download the [latest NetHunter app](https://store.nethunter.com/NetHunter.apk) from NetHunter Store
-- Update using `adb install NetHunter.apk`
-- If you run **Update Metapackages** and you get stuck on a package changelog, send keystrokes to the watch from WearHunter in NetHunter app, or from PC, for example:
-- Send key q to exit changelog `adb shell input keyevent KEYCODE_Q`
-- Send key 1 to install package maintainer's config `adb shell input keyevent KEYCODE_1`
-- Send ENTER `adb shell input keyevent KEYCODE_ENTER`
+- To update apps, use NetHunter Store to check and install the latest apps
+- To update Kali in chroot, run **Update Metapackages** in NetHunter app custom commands
  
 ### Enjoy Kali NetHunter on the TicWatch Pro 3
 
@@ -106,16 +103,15 @@ Magisk **24.3** is recommended.
   - [vbmeta image](https://kali.download/nethunter-images/devices/rubyfish/vbmeta.img)
   - [dm-verity disabler](https://kali.download/nethunter-images/devices/rubyfish/Disable-DM-Verity_ForceEncrypt.zip)
   - [OneOS, Stock ROMs, Ultra addon and Mobvoi packages](https://kali.download/nethunter-images/devices/rubyfish/) _(optional)_
-  - [TicWatch Pro 3 NetHunter zip](https://www.kali.org/get-kali/#kali-mobile) - Scroll down for TicWatch Pro 3
+  - [TicWatch Pro 3 NetHunter zip](https://drive.google.com/file/d/1-2uOjgOxaynGu8j77SAzHnPvuRivt9yU)
   - [Facer app for WearOS 2](https://kali.download/nethunter-images/devices/rubyfish/facer_wearos.zip)
   - [libnexmonkali.so](https://github.com/yesimxev/nethunter_files/raw/refs/heads/main/twp3/libnexmonkali.so)
 
 ## Additional recommended features & apps
 
-- [TotalCommander](https://www.totalcommander.ch/android/tcandroid323-armeabi.apk): useful for selecting eg. a Ducky script, use "adb install" method
-- Hijacker & Nexmon: install [as Magisk module](https://github.com/apk0mix5900/nexmon-twp3-magisk/releases/download/v1.2/nexmon-magisk-twp3-v1.2.zip) or [manually](https://forums.kali.org/t/hijacker-on-ticwatch-pro-3-with-wireless-injection/6242)
+- [TotalCommander](https://www.totalcommander.ch/android/tcandroid323-armeabi.apk): useful for selecting eg. a Ducky script, use "adb install" method to install
+- Hijacker & Nexmon: install [as Magisk module](https://github.com/apk0mix5900/nexmon-twp3-magisk/releases/download/v1.2.1/nexmon-magisk-twp3-v1.2.1.zip) or [manually](https://forums.kali.org/t/hijacker-on-ticwatch-pro-3-with-wireless-injection/6242)
 - [Wardriving](https://forums.kali.org/t/wardriving-on-ticwatch-pro-3-series/16422)
-- [NetHunter Kex](https://github.com/yesimxev/nethunter_files/raw/refs/heads/main/NetHunterKeX-watch.apk)
 
 ## Supported features
 
@@ -133,10 +129,9 @@ Magisk **24.3** is recommended.
 
 ## Upcoming features (not guaranteed)
 
-- NetHunter terminal keyboard compatibility
 - Router Keygen (to be optimised)
 - Mifare Classic Tool (need to build OS with android.hardware.nfc enabled)
 
 ## Hardware limitations
 
-- Power resource is not enough for any external adapters, although this kernel might support Y cable in the future!
+- Power resource is not enough for any external adapters, and the hardware does not support USB hub, even if powered USB hub is used.
