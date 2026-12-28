@@ -74,7 +74,6 @@ Stock WearOS2 is now also supported thanks to the Nexmon Magisk module by [apk0m
 - Reboot to recovery
 - Select Install -> ADB Sideload
 - Flash NetHunter image with `adb sideload`
-- Flash Magisk apk again with `adb sideload`
 - Reboot
 - Push libnexmonkali.so to watch `adb push libnexmonkali.so /sdcard`
 - Copy into chroot in adb shell `su -c 'cp /sdcard/libnexmonkali.so /data/local/nhsystem/kali-armhf/usr/lib/'`
@@ -87,6 +86,16 @@ Stock WearOS2 is now also supported thanks to the Nexmon Magisk module by [apk0m
 - Unzip facer zip for wearos and install the contents using `adb install-multiple *.apk`
 - Search for NetHunter on your phone
 - Select & Sync
+
+## Important note
+
+- If you are updating to **2026.4** release with a complete **NetHunter zip** flash in recovery, you may lose root, thanks to the new ramdisk-only kernel flash process in the installer.
+- To fix, repeat the following steps from the guide:
+  - Flash OneOS in recovery, no need to wipe (or WearOS 2 image in fastboot, then reflash TWRP image)
+  - Flash Magisk zip in recovery
+  - Flash DM-Verity_ForceEncrypt disabler in recovery
+  - reboot, check if root works
+  - Flash NetHunter image in recovery
 
 ## How to update
 
