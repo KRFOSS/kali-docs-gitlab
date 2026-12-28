@@ -91,7 +91,7 @@ Stock WearOS2 is now also supported thanks to the Nexmon Magisk module by [apk0m
 
 - If you are updating to **2026.4** release with a complete **NetHunter zip** flash in recovery, you may lose root, thanks to the new ramdisk-only kernel flash process in the installer.
 - To fix, repeat the following steps from the guide:
-  - Flash OneOS in recovery, no need to wipe (or WearOS 2 image in fastboot, then reflash TWRP image)
+  - Flash OneOS in recovery, no need to wipe (or WearOS 2 image in fastboot, then reflash TWRP image and boot into recovery)
   - Flash Magisk zip in recovery
   - Flash DM-Verity_ForceEncrypt disabler in recovery
   - reboot, check if root works
