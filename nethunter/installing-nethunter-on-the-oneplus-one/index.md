@@ -254,7 +254,7 @@ However, using a TWRP recovery mode, you can:
 - - -
 
 <!--Should this be here or lower down in the top section?-->
-Inside of the bootloader, it is possible to replace partition(s) using a binary image(s), giving a direct 1:1 copy, however, it lacks the the ability to be dynamic by running pre/post tasks scripts<!--which happens when installing from a ".ZIP" as `updater-script` will be executed (not sure about .img) - found this a confusing term, "installing a zip"-->.
+Inside of the bootloader, it is possible to replace partition(s) using a binary image(s), giving a direct 1:1 copy, however, it lacks the ability to be dynamic by running pre/post tasks scripts<!--which happens when installing from a ".ZIP" as `updater-script` will be executed (not sure about .img) - found this a confusing term, "installing a zip"-->.
 <!--
 - boot-patcher/META-INF/com/google/android/update-binary) - Kali NetHunter kernel installer (backend)
 - nethunter/META-INF/com/google/android/update-binary) - Kali NetHunter part (frontend)
@@ -504,7 +504,7 @@ Once Kali NetHunter is on the device, we can use the new app store to make sure 
 The first thing is to install packages on our host (Kali Linux) in order to communicate and interact with the mobile device (OnePlus One) when in various different states.
 We will be using [Android Debug Bridge (ADB)](https://developer.android.com/tools/adb) and fastboot. This is because:
 
-- adb lets you connect directly to your Android device and and perform a variety of operations when in recovery or system (aka "default normal operation")
+- adb lets you connect directly to your Android device and perform a variety of operations when in recovery or system (aka "default normal operation")
 - fastboot lets you install (flash) Android and interact with the device's bootloader
 
 <!--

@@ -100,7 +100,7 @@ kali@kali:~$
 
 So it looks like the values from **EDID are incorrect**, so we shouldn't listen to the monitor! We are going to need to manually define the values to use.
 
-The easiest way to do this would be to look at the make/model of the screen _(is there a a sticker on the back/under of the device?)_. Otherwise we can use the old fashion method of getting out a tape measure.
+The easiest way to do this would be to look at the make/model of the screen _(is there a sticker on the back/under of the device?)_. Otherwise we can use the old fashion method of getting out a tape measure.
 
 ## Why is it wrong?
 

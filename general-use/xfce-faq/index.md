@@ -73,7 +73,7 @@ go to **Settings > Window Manager** and:
 
 To switch from **Light** to **Dark**, just select the Dark themes in these settings.
 
-#### **Q:** I love the buttons on the right hand side, but I'd love them even more on the the left. How can I switch?
+#### **Q:** I love the buttons on the right hand side, but I'd love them even more on the left. How can I switch?
 
 **A:** You can move the buttons from one side to the other in **Settings > Window Manager > Style > Button Layout** and simply  drag and drop them to the other side of the word **Title**.
 

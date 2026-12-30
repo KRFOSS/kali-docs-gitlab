@@ -434,7 +434,7 @@ Version: 2.23.0+dfsg-2
 kali@kali:~/kali/packages/instaloader$
 ```
 
-And we can see its version is `2.23.0`, which is higher than than `2.4`, so we don't need to update the package. This will be covered in another guide when required.
+And we can see its version is `2.23.0`, which is higher than `2.4`, so we don't need to update the package. This will be covered in another guide when required.
 
 ### Maintainers
 

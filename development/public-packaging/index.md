@@ -22,7 +22,7 @@ Kali Linux has a large number of tools that it maintains and adds on a regular b
 - [Description] - What is the tool about? What does it do?
 - [Dependencies] - What is needed for the tool to work?
 - [Similar tools] - What other tools are out there?
-- [Activity] - When did the project start? Is is still actively being deployed?
+- [Activity] - When did the project start? Is it still actively being deployed?
 - [How to install] - How do you compile it?
 --- Note, using source code to acquire (e.g. git clone/svn checkout) can't be used - Also downloading from the head. Please use a "tag" or "release" version.
 - [How to use] - What are some basic commands/functions to demonstrate it?

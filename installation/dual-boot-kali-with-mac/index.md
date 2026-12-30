@@ -13,7 +13,7 @@ The model & year of the device will determine how successful your experience wil
 
 This guide will show you to dual-boot macOS/OS X with Kali Linux using [rEFInd](http://www.rodsbooks.com/refind/) boot manager. If you wish to replace macOS/OS X completely, please refer to our [single boot Kali on Mac hardware](/docs/installation/hard-disk-install-on-mac/) guide.
 
-By using using the 3rd party boot manager **rEFInd** _(a fork of [rEFIt](http://refit.sourceforge.net/))_ we are able to increase our control when booting over macOS/OS X OS's default option. This makes it perfect for dual booting, as a keyboard shortcut does not need to be used every time the device is powered on to boot Kali Linux. rEFInd also has the advantage of helping older hardware to boot from USB devices that would not be able to otherwise (e.g. non-EFI). Once Kali Linux has been installed, rEFInd can be customized to be hidden during boot or removed completely.
+By using the 3rd party boot manager **rEFInd** _(a fork of [rEFIt](http://refit.sourceforge.net/))_ we are able to increase our control when booting over macOS/OS X OS's default option. This makes it perfect for dual booting, as a keyboard shortcut does not need to be used every time the device is powered on to boot Kali Linux. rEFInd also has the advantage of helping older hardware to boot from USB devices that would not be able to otherwise (e.g. non-EFI). Once Kali Linux has been installed, rEFInd can be customized to be hidden during boot or removed completely.
 
 In our example, we will be installing Kali Linux on a Mac Mini (Mid 2011) using macOS High Sierra (10.13). The same procedure has also been tested on a Mac Book Air (Early 2014) using macOS Catalina (10.15).
 
