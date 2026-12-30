@@ -74,6 +74,7 @@ Stock WearOS2 is now also supported thanks to the Nexmon Magisk module by [apk0m
 - Reboot to recovery
 - Select Install -> ADB Sideload
 - Flash NetHunter image with `adb sideload`
+- Flash Magisk apk with `adb sideload`
 - Reboot
 - Push libnexmonkali.so to watch `adb push libnexmonkali.so /sdcard`
 - Copy into chroot in adb shell `su -c 'cp /sdcard/libnexmonkali.so /data/local/nhsystem/kali-armhf/usr/lib/'`
@@ -87,15 +88,9 @@ Stock WearOS2 is now also supported thanks to the Nexmon Magisk module by [apk0m
 - Search for NetHunter on your phone
 - Select & Sync
 
-## Important note
+## Updating from older builds
 
-- If you are updating to **2026.4** release with a complete **NetHunter zip** flash in recovery, you may lose root, thanks to the new ramdisk-only kernel flash process in the installer.
-- To fix, repeat the following steps from the guide:
-  - Flash OneOS in recovery, no need to wipe (or WearOS 2 image in fastboot, then reflash TWRP image and boot into recovery)
-  - Flash Magisk zip in recovery
-  - Flash DM-Verity_ForceEncrypt disabler in recovery
-  - reboot, check if root works
-  - Flash NetHunter image in recovery
+- If you happen to lose root, caused by the new **magiskboot** that was in **2026.4 installer** then make sure you use the installer from this guide **Downloads** section. You may need to start from the first step to have a clean flash.
 
 ## How to update
 
@@ -112,7 +107,7 @@ Stock WearOS2 is now also supported thanks to the Nexmon Magisk module by [apk0m
   - [vbmeta image](https://kali.download/nethunter-images/devices/rubyfish/vbmeta.img)
   - [dm-verity disabler](https://kali.download/nethunter-images/devices/rubyfish/Disable-DM-Verity_ForceEncrypt.zip)
   - [OneOS, Stock ROMs, Ultra addon and Mobvoi packages](https://kali.download/nethunter-images/devices/rubyfish/) _(optional)_
-  - [TicWatch Pro 3 NetHunter zip](https://drive.google.com/file/d/1-2uOjgOxaynGu8j77SAzHnPvuRivt9yU)
+  - [TicWatch Pro 3 NetHunter zip](https://drive.google.com/file/d/1TKEneAbC2HV_u6yjvCih4B9dLJUTBbIO)
   - [Facer app for WearOS 2](https://kali.download/nethunter-images/devices/rubyfish/facer_wearos.zip)
   - [libnexmonkali.so](https://github.com/yesimxev/nethunter_files/raw/refs/heads/main/twp3/libnexmonkali.so)
 
