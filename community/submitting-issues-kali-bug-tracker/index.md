@@ -144,7 +144,7 @@ kali@kali:~$
 
 ### Building the Description Scenario
 
-This is your opportunity to to help us out and provide a well thought-out description of the problem you're experiencing. Please provide as many details and facts as possible.
+This is your opportunity to help us out and provide a well thought-out description of the problem you're experiencing. Please provide as many details and facts as possible.
 
 Please ensure you include the following where applicable:
 

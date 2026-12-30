@@ -23,7 +23,7 @@ First are the *main branches*, which are the most frequently used, and the most 
 
 Each of these branches provide a complete distribution of the Kali OS. You should be using either one or the other, but there's no point having both enabled at the same time.
 
-Next are the *partial branches*, which are meant to be used *in addition* to the the `kali-rolling` branch. They usually provide more recent versions of the packages that are found in kali-rolling, and at time they might even provide additional packages. These branches can't be used alone, as they don't contain a complete distribution of Kali.
+Next are the *partial branches*, which are meant to be used *in addition* to the `kali-rolling` branch. They usually provide more recent versions of the packages that are found in kali-rolling, and at time they might even provide additional packages. These branches can't be used alone, as they don't contain a complete distribution of Kali.
 
 Note that the casual user will likely not need those branches, except in very special cases. The partial branches are:
 

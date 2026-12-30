@@ -42,7 +42,7 @@ Once you have the correct information on the tool, a request for the tool to be 
 
      [Similar tools] - What other tools are out there?
 
-     [Activity] - When did the project start? Is is still actively being deployed?
+     [Activity] - When did the project start? Is it still actively being deployed?
 
      [How to install] - How do you compile it?
 

@@ -216,7 +216,7 @@ A PeerTube instance, which has all our created videos hosted on.
 
 ## Social Media Networks
 
-We're on social platforms too, if you want to to follow us for any announcements and news:
+We're on social platforms too, if you want to follow us for any announcements and news:
 
 - [Bluesky](https://bsky.app/profile/kalilinux.bsky.social) <!-- https://kalilinux.bsky.social/ -->
 - [Facebook](https://www.facebook.com/KaliLinux/)

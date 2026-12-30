@@ -76,7 +76,7 @@ kali@kali:~$ vmware
 kali@kali:~$
 ```
 
-At this point, you should be be straight forward, often just clicking through.
+At this point, it should be straightforward, often just clicking through.
 
 ---
 
