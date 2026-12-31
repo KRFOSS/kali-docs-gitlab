@@ -20,7 +20,7 @@ Types: deb
 URIs: http://http.kali.org/kali/
 Suites: kali-rolling
 Components: main contrib non-free non-free-firmware
-Signed-By: /usr/share/keyrings/kali-archive-keyring.gpg
+Signed-By: /usr/share/keyrings/kali-archive-keyring.pgp
 
 kali@kali:~$
 ```
@@ -154,7 +154,7 @@ Types: deb
 URIs: http://http.kali.org/kali/
 Suites: kali-rolling
 Components: main contrib non-free non-free-firmware
-Signed-By: /usr/share/keyrings/kali-archive-keyring.gpg
+Signed-By: /usr/share/keyrings/kali-archive-keyring.pgp
 ```
 
 - **Types** is going to be `deb` (Regular Binary), but you can also add `deb-src` (Source) if you need to download the sources of the packages

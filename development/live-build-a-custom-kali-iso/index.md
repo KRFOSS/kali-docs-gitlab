@@ -101,7 +101,7 @@ With the environment all prepared, we start the process by setting up the build-
 
 ```console
 $ cd /usr/share/debootstrap/scripts/
-$ (echo "default_mirror http://http.kali.org/kali"; sed -e "s/debian-archive-keyring.gpg/kali-archive-keyring.gpg/g" sid) > /tmp/kali
+$ (echo "default_mirror http://http.kali.org/kali"; sed -e "s/debian-archive-keyring/kali-archive-keyring/g" sid) > /tmp/kali
 $ sudo mv /tmp/kali .
 $ sudo ln -s kali kali-rolling
 $

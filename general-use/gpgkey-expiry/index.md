@@ -38,9 +38,6 @@ If your Kali installation is more than 2 years old, it may no longer be supporte
 Another way to resolve this issue is to retrieve the latest key and store it in a place where apt will find it.
 
 ```console
-kali@kali:~$ sudo wget https://archive.kali.org/archive-keyring.gpg -O /usr/share/keyrings/kali-archive-keyring.gpg
+kali@kali:~$ sudo wget https://archive.kali.org/archive-keyring.pgp -O /usr/share/keyrings/kali-archive-keyring.pgp
 
 ```
-
-
-

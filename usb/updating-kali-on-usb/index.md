@@ -23,7 +23,7 @@ Types: deb
 URIs: http://http.kali.org/kali/
 Suites: kali-rolling
 Components: main contrib non-free non-free-firmware
-Signed-By: /usr/share/keyrings/kali-archive-keyring.gpg
+Signed-By: /usr/share/keyrings/kali-archive-keyring.pgp
 
 kali@kali:~$
 ```

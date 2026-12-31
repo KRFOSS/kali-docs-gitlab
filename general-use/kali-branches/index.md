@@ -86,7 +86,7 @@ Types: deb
 URIs: http://http.kali.org/kali/
 Suites: kali-rolling
 Components: main contrib non-free non-free-firmware
-Signed-By: /usr/share/keyrings/kali-archive-keyring.gpg
+Signed-By: /usr/share/keyrings/kali-archive-keyring.pgp
 ```
 
 Note that for systems installed before the release of [Kali 2026.2](/blog/kali-linux-2026-2-release/), this file might not exist, and instead users should have the following entry in `/etc/apt/sources.list`:
